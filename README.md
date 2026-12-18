@@ -34,3 +34,6 @@ python.exe -m pip install numpy scipy matplotlib
 Run from command line: python.exe lp_filter.py (or full filename with version like python.exe lp_resize_0.1.0.py).
 Output is fmtc_resample filter call for avisynth script in command line and mathplot window with options to save image.
 <img width="1600" height="900" alt="LP_resize010_ex01" src="https://github.com/user-attachments/assets/b5c27717-1323-4209-87a2-b9c559c48d0d" />
+
+
+Most of the script designed by Google Gemini AI.
