@@ -1,3 +1,4 @@
+<img width="1600" height="900" alt="LP_resize010_ex01" src="https://github.com/user-attachments/assets/b5c27717-1323-4209-87a2-b9c559c48d0d" />
 # LinProgResize
 Linear programming resize filter coeffs computing (using python)
 
