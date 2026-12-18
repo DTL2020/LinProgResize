@@ -21,11 +21,11 @@ alias_near=0.15 - max near aliasing allowed (in frequencies about 1..1.5),
 
 alias_far=0.02 -  max far aliasing allowed (in frequencies about 1.5 to inf),
 
-ringing_max=0.005 - max allowed ringing (at transient responce, sharp edges of the big objects),
+ringing_max=0.005 - max allowed ringing (at transient response, sharp edges of the big objects),
 
-impulse_tail_max=0.005 - max allowed ringing (at impulse responce, fine single details),
+impulse_tail_max=0.005 - max allowed ringing (at impulse response, fine single details),
 
-max_overshoot=0.15 - max overshoot allowed (at transient responce, sharp edges of the big objects, acutance tuning).
+max_overshoot=0.15 - max overshoot allowed (at transient response, sharp edges of the big objects, acutance tuning).
 
 Installation: download portable (or other) python (version 3.9.25 tested) and install used libraries (from command line)
 
