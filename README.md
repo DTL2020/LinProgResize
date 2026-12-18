@@ -31,7 +31,7 @@ Installation: download portable (or other) python (version 3.9.25 tested) and in
 
 python.exe -m pip install numpy scipy matplotlib
 
-Run from command line: python.exe lp_filter.py (or full filename with version like python.exe lp_resize_0.1.0.py).
+Run from command line: python.exe lp_filter.py (or full filename with version like python.exe lp_resize_0.1.1.py).
 Output is fmtc_resample filter call for avisynth script in command line and mathplot window with options to save image.
 Example:
 <img width="1600" height="900" alt="LP_resize011_ex01" src="https://github.com/user-attachments/assets/878cd8a3-3318-422f-9b7d-8f43d577b429" />
